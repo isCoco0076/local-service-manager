@@ -15,6 +15,26 @@ flowchart LR
     Manager --> Services["由 Windows 任务计划程序托管的开发服务"]
 ```
 
+## 界面预览
+
+截图中的服务、路径、日志和性能数值均为演示数据。
+
+![托管服务列表与整机性能概览，选中的 API 服务已通过健康检查](docs/screenshots/managed-services.png)
+
+<details>
+<summary>外部发现与分类</summary>
+
+![外部发现列表，可按名称、路径、端口搜索，并查看服务的分类依据](docs/screenshots/external-discovery.png)
+
+</details>
+
+<details>
+<summary>本次运行日志</summary>
+
+![托管 API 的本次服务输出和管理日志](docs/screenshots/run-logs.png)
+
+</details>
+
 ## 主要能力
 
 - **启动配置可以复用**：保存程序、参数、工作目录、环境变量、端口和健康检查。Agent 用命令行操作，你用桌面窗口操作，双方使用同一份配置。
