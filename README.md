@@ -2,6 +2,8 @@
 
 **让 Agent 启动开发服务，关掉会话后继续跑。**
 
+**[下载 Windows x64 安装包](https://github.com/isCoco0076/local-service-manager/releases/latest/download/LocalServiceManager-Setup-win-x64.exe)** · [查看所有版本](https://github.com/isCoco0076/local-service-manager/releases)
+
 在 Windows 上用 Agent 开发时，可以让它通过本机服务管理器启动 Vite 前端、Python API 或 Java 后端。服务由 Windows 任务计划程序独立托管。Agent 会话、启动终端或管理器窗口关闭后，已启动的托管服务仍会继续运行。
 
 比如第一次让 Agent 把项目的前端和后端登记好。之后直接打开桌面窗口，选中服务就能按原配置启动、停止或重启。后端启动失败时，点开这条服务就能看本次日志，无需再开 Agent 或回找原来的终端。
@@ -32,7 +34,13 @@ flowchart LR
 
 需要排查整台机器时，用任务管理器看进程和系统细节。需要反复启动一个项目，或在 Agent 退出后继续管理它时，用这里保存的服务条目。
 
-## 构建和安装
+## 下载与安装
+
+在 Windows 10 或 11 x64 上双击下载的 `LocalServiceManager-Setup-win-x64.exe`，确认安装后，从桌面打开「本机服务管理器」。安装包已包含桌面程序和命令行工具，无需编译。更新前请先关闭窗口并停止托管服务，原有配置和日志会保留。
+
+在「管理器托管 → 添加服务」登记项目，保存后选中它并点击「启动」。
+
+## 从源码构建
 
 需要 Windows x64、.NET Framework 4.x、PowerShell 和 Windows 任务计划程序。在源码目录执行：
 
@@ -41,7 +49,7 @@ flowchart LR
 .\Install.ps1 -Open
 ```
 
-安装后，可通过「本机服务管理器」桌面快捷方式打开窗口。到「管理器托管 → 添加服务」登记项目，保存后选中它并点击「启动」。
+维护者可以运行 `./Build-Release.ps1 -Version 1.0.0` 生成安装包，产物在 `bin/release/`。
 
 ## 让 Agent 启动，你在桌面接手
 
