@@ -77,3 +77,7 @@ $csm = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Codex\ServiceMan
 ```
 
 布局检查使用独立测试窗口，覆盖不同窗口尺寸、字体和分隔条约束。编译程序和验证产物放在 `bin/`。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。你可以使用、修改和分发本项目，包括用于商业用途。分发时请保留版权及许可声明。
